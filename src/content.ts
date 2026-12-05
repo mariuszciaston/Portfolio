@@ -1,4 +1,12 @@
 const webdevProjects = [
+	// {
+	// 	href: 'xxx',
+	// 	imgSrc: 'webdev/Blog-API.png',
+	// 	title: 'Blog API',
+	// 	year: '2026',
+	// 	description: 'xxx',
+	// },
+
 	{
 		href: 'https://file-storage-mariusz-ciaston.koyeb.app/',
 		imgSrc: 'webdev/File-Storage.png',
@@ -71,11 +79,11 @@ const webdevProjects = [
 	},
 
 	{
-		href: 'https://mariuszciaston.github.io/minimaLIST/',
-		imgSrc: 'webdev/minimaList.png',
-		title: 'minimaLIST',
+		href: 'https://github.com/mariuszciaston/Data-Structures-and-Algorithms-Projects',
+		imgSrc: 'webdev/Chess.png',
+		title: 'Data Structures and Algorithms Projects',
 		year: '2023',
-		description: 'simple black and white to-do list app with sounds',
+		description: 'Recursion / Merge Sort / Linked Lists / HashMap / Binary Search Trees / Knights Travails',
 	},
 
 	{
@@ -86,11 +94,19 @@ const webdevProjects = [
 		description: 'search by city or use location, color is based on temperature, API training',
 	},
 	{
+		href: 'https://mariuszciaston.github.io/minimaLIST/',
+		imgSrc: 'webdev/minimaList.png',
+		title: 'minimaLIST',
+		year: '2023',
+		description: 'simple black and white to-do list app with sounds',
+	},
+
+	{
 		href: 'https://mariuszciaston.github.io/Tic-Tac-Toe/',
 		imgSrc: 'webdev/Tic-Tac-Toe.png',
 		title: 'Tic Tac Toe',
 		year: '2023',
-		description: 'game with PvC, PvP modes and three difficulty levels',
+		description: 'game with PvC, PvP modes and three difficulty levels (using minimax algorithm)',
 	},
 	{
 		href: 'https://mariuszciaston.github.io/Sign-Up_Form/',
