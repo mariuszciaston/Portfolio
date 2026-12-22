@@ -1,12 +1,11 @@
 const webdevProjects = [
-	// {
-	// 	href: 'xxx',
-	// 	imgSrc: 'webdev/Blog-API.png',
-	// 	title: 'Blog API',
-	// 	year: '2026',
-	// 	description: 'xxx',
-	// },
-
+	{
+		href: 'https://blog-40i6.onrender.com/',
+		imgSrc: 'webdev/Blog-API.png',
+		title: 'Blog API',
+		year: '2026',
+		description: 'basic blog site with two frontends and JWT authentication',
+	},
 	{
 		href: 'https://file-storage-mariusz-ciaston.koyeb.app/',
 		imgSrc: 'webdev/File-Storage.png',
