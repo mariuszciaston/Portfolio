@@ -1,5 +1,12 @@
 const webdevProjects = [
 	{
+		href: 'https://where-is-waldo-16c4.onrender.com/',
+		imgSrc: 'webdev/Where-is-Waldo.png',
+		title: "Where's Waldo.png",
+		year: '2026',
+		description: 'A Photo Tagging App',
+	},
+	{
 		href: 'https://blog-40i6.onrender.com/',
 		imgSrc: 'webdev/Blog-API.png',
 		title: 'Blog API',
