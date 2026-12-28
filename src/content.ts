@@ -2,7 +2,7 @@ const webdevProjects = [
 	{
 		href: 'https://where-is-waldo-16c4.onrender.com/',
 		imgSrc: 'webdev/Where-is-Waldo.png',
-		title: "Where's Waldo.png",
+		title: "Where's Waldo",
 		year: '2026',
 		description: 'A Photo Tagging App with Playwright end-to-end testing',
 	},
